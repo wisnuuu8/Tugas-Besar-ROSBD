@@ -1,0 +1,15 @@
+# Dataset
+tokopedia_clean.csv
+
+# Embeddings
+tokopedia_embeddings.pkl
+
+# Virtual Environment
+.venv/
+
+# Cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
